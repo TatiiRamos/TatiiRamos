@@ -15,7 +15,7 @@ Stack: React, TypeScript, Tailwind CSS, Firebase (Auth, Firestore, Cloud Functio
 
 Estado: en desarrollo activo — abiertas conversaciones con early adopters y empresas interesadas en implementarlo.
 
-📩 ¿Te interesa una demo de INFRAX para tu empresa? Escribime a tatiiramos9@gmail.com.
+📩 ¿Te interesa una demo de INFRAX para tu empresa? Escribime a infraxsecurity@gmail.com.
 
 ---
 
