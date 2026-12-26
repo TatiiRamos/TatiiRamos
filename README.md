@@ -36,5 +36,5 @@ Estado: en desarrollo activo — abiertas conversaciones con early adopters y em
 
 Disponible para proyectos de desarrollo frontend, auditorías de interfaz y maquetación web segura.
 
-- **Email:** tatiiramos9@gmail.com
+- **Email:** infraxsecurity@gmail.com
 - **LinkedIn:** [linkedin.com/in/tatiana-ramos-gpti](https://www.linkedin.com/in/tatiana-ramos-gpti/)
